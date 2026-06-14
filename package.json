@@ -1,0 +1,18 @@
+{
+  "name": "crawler-agentic",
+  "version": "0.1.0",
+  "description": "Local AI-agent-friendly crawler using Node.js, Crawlee and CheerioCrawler.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "crawl": "node src/cli/run-crawl.js",
+    "crawl:example": "node src/cli/run-crawl.js --site example-site --max-pages 5",
+    "list:sites": "node src/cli/run-crawl.js --list-sites"
+  },
+  "dependencies": {
+    "crawlee": "^3.13.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
